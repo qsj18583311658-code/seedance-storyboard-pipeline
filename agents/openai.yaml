@@ -1,0 +1,7 @@
+interface:
+  display_name: "Seedance Storyboard Pipeline"
+  short_description: "Script to storyboard and Seedance prompts"
+  default_prompt: "Use $seedance-storyboard-pipeline to turn my script or idea into shots, storyboard prompts, and Seedance prompts."
+
+policy:
+  allow_implicit_invocation: true
